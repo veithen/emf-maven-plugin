@@ -22,7 +22,7 @@
     <parent>
         <groupId>com.github.veithen</groupId>
         <artifactId>parent</artifactId>
-        <version>58</version>
+        <version>59-SNAPSHOT</version>
     </parent>
 
     <groupId>com.github.veithen.maven</groupId>
@@ -50,7 +50,8 @@
 
     <properties>
         <github.repository>emf-maven-plugin</github.repository>
-        <javaVersion>17</javaVersion>
+        <javaVersion>25</javaVersion>
+        <buildJavaVersion>25</buildJavaVersion>
         <project.build.outputTimestamp>2022-01-23T12:50:00Z</project.build.outputTimestamp>
         <maven.version>3.10.3</maven.version>
     </properties>
